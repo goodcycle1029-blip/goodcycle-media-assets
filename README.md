@@ -12,6 +12,13 @@
 - 경로를 규칙대로 둔다. `detail/{상품코드}/`, `promo/{캠페인}/`, `logo/` 처럼 폴더로 나누고 파일명은 영문·숫자로만 쓴다.
 - 개인정보·내부 주소·API 키를 넣지 않는다. 이 저장소는 누구나 볼 수 있다.
 
+## 지금 쓰는 경로 (2026-12-10 이전 완료)
+```
+detail/<상품코드>.jpg   ← 쿠팡 상세 이미지 자동 공개(publish_bridge.py). 지금은 평면 경로를 쓴다.
+```
+- 공개 주소: `https://goodcycle1029-blip.github.io/goodcycle-media-assets/detail/<상품코드>.jpg`
+- 옛 저장소(`goodcycle1029-blip.github.io/detail/<상품코드>.jpg`)의 이미지는 **그대로 둔다**(기존 상세 URL 유지).
+
 ## 폴더 (예정)
 
 ```
